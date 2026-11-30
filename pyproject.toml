@@ -33,7 +33,7 @@ dev = [
     "tox (==4.67.16)",
     "coverage (==7.17.5)",
     "model-bakery (==1.25.0)",
-    "tox-uv>=1.37.9",
+    "tox-uv>=1.37.10",
 ]
 
 [tool.hatch.build.targets.wheel]
