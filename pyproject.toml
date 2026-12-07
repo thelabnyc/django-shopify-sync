@@ -30,10 +30,10 @@ dev = [
     "psycopg2-binary (==2.9.13)",
     "ipdb (==0.13.13)",
     "ruff (>=0.17.6)",
-    "tox (==4.67.19)",
+    "tox (==4.67.20)",
     "coverage (==7.18.0)",
     "model-bakery (==1.25.0)",
-    "tox-uv>=1.37.10",
+    "tox-uv>=1.37.11",
 ]
 
 [tool.hatch.build.targets.wheel]
